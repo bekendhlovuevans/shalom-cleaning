@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shalom Cleaning Services</title>
+<style>
+body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#f5f5f5;color:#333}
+header{background:#1f6f8b;color:white;padding:30px;text-align:center}
+section{padding:40px;max-width:900px;margin:auto}
+.card{background:white;padding:25px;border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,0.1);margin-bottom:25px}
+.price{font-size:28px;font-weight:bold;color:#1f6f8b}
+button{background:#1f6f8b;color:white;border:none;padding:12px 20px;border-radius:6px;font-size:16px;cursor:pointer}
+footer{background:#222;color:white;text-align:center;padding:20px;margin-top:40px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Shalom Cleaning Services</h1>
+<p>"We don't cut corners, we clean them"</p>
+</header>
+
+<section>
+<div class="card">
+<h2>About Us</h2>
+<p>Shalom Cleaning Services is a professional cleaning company based in Kempton Park. We provide reliable and affordable cleaning solutions for homes, offices, and schools.</p>
+</div>
+
+<div class="card">
+<h2>Bin Cleaning for Schools</h2>
+<p>We specialize in cleaning and disinfecting waste bins for primary schools to maintain a hygienic environment for learners and staff.</p>
+<ul>
+<li>Deep bin washing</li>
+<li>Disinfection and sanitizing</li>
+<li>Odor removal</li>
+<li>Pest prevention</li>
+</ul>
+<p class="price">R100 per bin</p>
+</div>
+
+<div class="card">
+<h2>Why Choose Us</h2>
+<ul>
+<li>Affordable pricing</li>
+<li>Reliable service</li>
+<li>Professional cleaning</li>
+<li>Flexible schedules (weekly, bi‑weekly, monthly)</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Contact Us</h2>
+<p><strong>Owner:</strong> Evans Ndhlovu</p>
+<p><strong>Phone:</strong> 071 941 0578</p>
+<p><strong>Email:</strong> bekendhlovu@gmail.com</p>
+<p><strong>Location:</strong> Kempton Park, South Africa</p>
+<button onclick="window.location.href='mailto:bekendhlovu@gmail.com'">Email Us</button>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Shalom Cleaning Services</p>
+</footer>
+
+</body>
+</html>
